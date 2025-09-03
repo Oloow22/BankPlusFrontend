@@ -1,0 +1,50 @@
+# Environment variables
+.env
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+bun.lockb
+
+# Bun cache
+.bun/
+
+# Vite build output
+dist/
+.vite/
+
+# TypeScript
+*.tsbuildinfo
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Logs
+logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Optional: Mac/Linux user-specific files
+*.swp
+*~
+
+# Optional: JetBrains IDE user files
+.idea/
+*.iml
+
+# Output folders
+build/
+out/
+
+# Coverage reports
+coverage/
